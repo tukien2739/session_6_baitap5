@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    background-color: #4CAF51;
+    height: 50px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    color: white;
+}
+.intro h1{
+    font-size:40px;
+}
+.nav-menu a{
+    gap: 20px;
+    color: white;
+    text-decoration: none;
+}
+.nav-menu a:hover{
+    color: black ;
+}
+.nav-menu{
+    display: flex;
+    gap: 20px;
+}
+.intro{
+    display: flex;
+    flex-direction: column;
+    background-color: #F4F4F4;
+    width: 100%;
+    height: 300px;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.intro a{
+    border-radius: 3px;
+    background-color: #4CAF51;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+.intro a:hover{
+    color: black;
+}
+
+.main-menu ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 10px 10px; 
+}
+.main-menu ul li{
+    background-color: #DDDDDD;
+    height: 40px;
+    color: black;
+    width: 100%;
+    margin: 10px;
+    align-content: center;
+    text-align: center;
+    border-radius: 3px;
+
+}
+.main-menu a{
+    text-decoration: none;
+    color: black;
+}
+.main-menu ul li:hover{
+    background-color: #4CAF51;
+}
+.main-menu ul li:hover a {
+    color: white;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    padding: 20px;
+    color: white;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+}
